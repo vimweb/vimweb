@@ -1,8 +1,6 @@
 # Hello, I am a stupid engineer.
 **I make stupid engineering stuff for a stupid world.**
 
-# Hola, soy un ingeniero estúpido.
-**Hago cosas estúpidas de ingeniería para un mundo estúpido.**
 
 ![Role](https://img.shields.io/badge/Role-Resurrected_CEO-black?style=flat-square)
 ![Powered By](https://img.shields.io/badge/Powered_By-Pure_Laziness-red?style=flat-square)
