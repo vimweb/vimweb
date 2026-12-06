@@ -29,7 +29,7 @@ My GitHub résumé highlights my tenure as **Former CEO, CTO, and sole employee 
 * **Zero pretensions:** Don't expect clean architecture or Silicon Valley best practices. I'm here to test stuff, break it, and figure out why it exploded.
 
 ### 📊 Current Status
-- 🔭 **Tinkering with:** Whatever manual task is annoying me the most this week.
+- 🔭 **Tinkering with:** Whatever manual task in CATIA V5 with the f***ing shit of VBA.
 - 🧠 **Skill level:** Just enough to make it work; just enough to know there's definitely a more elegant way to do it.
 - 💼 **Availability:** Not looking for a dev job, though if you need a resurrected CEO of a nonexistent company, let's talk.
 
@@ -50,6 +50,6 @@ En mi currículum de GitHub destaca haber sido **ex-CEO, CTO y único empleado d
 * **Cero pretensiones:** No busques arquitecturas limpias de manual ni buenas prácticas de Silicon Valley. Aquí se viene a probar, romper cosas y ver por qué explotan.
 
 ### 📊 Estado actual
-- 🔭 **Trasteando con:** La tarea manual que más me esté amargando esta semana.
+- 🔭 **Trasteando con:** Mierdas varias de VBA y CATIA V5.
 - 🧠 **Nivel técnico:** Lo justo para que funcione, lo suficiente para saber que seguro hay una forma más elegante de hacerlo.
 - 💼 **Disponibilidad:** No busco trabajo de *developer*, pero si necesitas a un CEO resucitado de una empresa inexistente, hablamos.
