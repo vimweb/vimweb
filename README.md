@@ -50,6 +50,6 @@ En mi currículum de GitHub destaca haber sido **ex-CEO, CTO y único empleado d
 * **Cero pretensiones:** No busques arquitecturas limpias de manual ni buenas prácticas de Silicon Valley. Aquí se viene a probar, romper cosas y ver por qué explotan.
 
 ### 📊 Estado actual
-- 🔭 **Trasteando con:** Intentando que mi tarea de Catia se haga sola.
+- 🔭 **Trasteando con:** La tarea manual que más me esté amargando esta semana.
 - 🧠 **Nivel técnico:** Lo justo para que funcione, lo suficiente para saber que seguro hay una forma más elegante de hacerlo.
 - 💼 **Disponibilidad:** No busco trabajo de *developer*, pero si necesitas a un CEO resucitado de una empresa inexistente, hablamos.
